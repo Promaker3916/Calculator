@@ -18,14 +18,15 @@ jobs:
           # Point Gradle to the Android SDK
           echo "sdk.dir=$ANDROID_HOME" > local.properties
           
-          # Create the licenses directory and accept the agreement
+          # Accept the license
           mkdir -p $ANDROID_HOME/licenses
           echo "8933bad161af4178b1185d1a37fbf41ea5261c55" > $ANDROID_HOME/licenses/android-sdk-license
           
-          # Run the build
-          gradle assembleDebug
+          # Run the build with stacktrace for debugging
+          gradle :app:assembleDebug --stacktrace
 
       - name: Upload APK
+        if: success()
         uses: actions/upload-artifact@v4
         with:
           name: app-debug
