@@ -1,5 +1,5 @@
 <resources>
-    <style name="CalcButton.Number" parent="Widget.AppCompat.Button">
+    <style name="CalcButton.Number">
         <item name="android:layout_width">0dp</item>
         <item name="android:layout_height">70dp</item>
         <item name="android:layout_columnWeight">1</item>
@@ -9,7 +9,7 @@
         <item name="android:textSize">22sp</item>
     </style>
 
-    <style name="CalcButton.Special" parent="Widget.AppCompat.Button">
+    <style name="CalcButton.Special">
         <item name="android:layout_width">0dp</item>
         <item name="android:layout_height">70dp</item>
         <item name="android:layout_columnWeight">1</item>
@@ -19,7 +19,7 @@
         <item name="android:textSize">20sp</item>
     </style>
 
-    <style name="CalcButton.Operator" parent="Widget.AppCompat.Button">
+    <style name="CalcButton.Operator">
         <item name="android:layout_width">0dp</item>
         <item name="android:layout_height">70dp</item>
         <item name="android:layout_columnWeight">1</item>
@@ -29,7 +29,7 @@
         <item name="android:textSize">24sp</item>
     </style>
 
-    <style name="CalcButton.Equals" parent="Widget.AppCompat.Button">
+    <style name="CalcButton.Equals">
         <item name="android:layout_width">0dp</item>
         <item name="android:layout_height">70dp</item>
         <item name="android:layout_columnWeight">1</item>
