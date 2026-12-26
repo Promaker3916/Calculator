@@ -1,9 +1,16 @@
-apply plugin: 'com.android.application'
+plugins {
+    id 'com.android.application'
+}
+
 android {
-    compileSdkVersion 33
+    namespace 'com.example.calculator'
+    compileSdk 33
+
     defaultConfig {
         applicationId "com.example.calculator"
-        minSdkVersion 21
-        targetSdkVersion 33
+        minSdk 21
+        targetSdk 33
+        versionCode 1
+        versionName "1.0"
     }
 }
