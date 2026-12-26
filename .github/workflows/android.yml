@@ -18,19 +18,19 @@ jobs:
           # Point Gradle to the Android SDK
           echo "sdk.dir=$ANDROID_HOME" > local.properties
           
+          # Clean up any potential corrupted SDK state
+          rm -rf $ANDROID_HOME/platforms/android-34
+          
           # Create licenses directory
           mkdir -p $ANDROID_HOME/licenses
           
-          # Accept licenses by creating the file and running the manager
+          # Accept licenses
           echo "8933bad161af4178b1185d1a37fbf41ea5261c55" > $ANDROID_HOME/licenses/android-sdk-license
           echo "d56f51874783510b643d78906154625575510f22" >> $ANDROID_HOME/licenses/android-sdk-license
           echo "504667f4c0de7af1a06de9f4b1727b84351f2910" >> $ANDROID_HOME/licenses/android-sdk-license
           
-          # Use absolute path to accept remaining licenses
-          yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --licenses > /dev/null || true
-          
-          # Run the build
-          gradle :app:assembleDebug
+          # Run the build with fresh dependencies
+          gradle :app:assembleDebug --refresh-dependencies
 
       - name: Upload APK
         if: success()
