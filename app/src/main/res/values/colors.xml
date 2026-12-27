@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_light">#F1F2F4</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="pill_bg">#E6E7EA</color>
+    <color name="btn_neutral">#F7F8FA</color>
+    <color name="text_primary">#18191C</color>
+    <color name="text_muted">#7A7D85</color>
+    <color name="accent_orange">#FF7A00</color>
+</resources>
