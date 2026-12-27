@@ -1,39 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="CalcButton.Number">
+    <!-- Base button style to fix the "CalcButton not found" error -->
+    <style name="CalcButton">
         <item name="android:layout_width">0dp</item>
         <item name="android:layout_height">70dp</item>
         <item name="android:layout_columnWeight">1</item>
         <item name="android:layout_margin">6dp</item>
+    </style>
+
+    <style name="CalcButton.Number" parent="CalcButton">
         <item name="android:background">@drawable/bg_button_number</item>
         <item name="android:textColor">#FFFFFF</item>
         <item name="android:textSize">22sp</item>
     </style>
 
-    <style name="CalcButton.Special">
-        <item name="android:layout_width">0dp</item>
-        <item name="android:layout_height">70dp</item>
-        <item name="android:layout_columnWeight">1</item>
-        <item name="android:layout_margin">6dp</item>
+    <style name="CalcButton.Special" parent="CalcButton">
         <item name="android:background">@drawable/bg_button_special</item>
         <item name="android:textColor">#81C995</item>
         <item name="android:textSize">20sp</item>
     </style>
 
-    <style name="CalcButton.Operator">
-        <item name="android:layout_width">0dp</item>
-        <item name="android:layout_height">70dp</item>
-        <item name="android:layout_columnWeight">1</item>
-        <item name="android:layout_margin">6dp</item>
+    <style name="CalcButton.Operator" parent="CalcButton">
         <item name="android:background">@drawable/bg_button_operator</item>
         <item name="android:textColor">#81C995</item>
         <item name="android:textSize">24sp</item>
     </style>
 
-    <style name="CalcButton.Equals">
-        <item name="android:layout_width">0dp</item>
-        <item name="android:layout_height">70dp</item>
-        <item name="android:layout_columnWeight">1</item>
-        <item name="android:layout_margin">6dp</item>
+    <style name="CalcButton.Equals" parent="CalcButton">
         <item name="android:background">@drawable/bg_button_equals</item>
         <item name="android:textColor">#FFFFFF</item>
         <item name="android:textSize">24sp</item>
