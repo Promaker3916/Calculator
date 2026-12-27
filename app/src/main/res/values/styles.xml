@@ -1,39 +1,71 @@
-<style name="CalcRow">
-    <item name="android:layout_width">match_parent</item>
-    <item name="android:layout_height">wrap_content</item>
-    <item name="android:orientation">horizontal</item>
-    <item name="android:gravity">center</item>
-    <item name="android:layout_marginBottom">8dp</item>
-</style>
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="CalcButton">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">75dp</item>
+        <item name="android:layout_columnWeight">1</item>
+        <item name="android:layout_margin">6dp</item>
+        <item name="android:padding">10dp</item>
+        <item name="android:gravity">center</item>
+    </style>
+    <style name="CalcButton.Number" parent="CalcButton">
+        <item name="android:background">@drawable/bg_button_number</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">24sp</item>
+    </style>
+    <style name="CalcButton.Special" parent="CalcButton">
+        <item name="android:background">@drawable/bg_button_special</item>
+        <item name="android:textColor">#81C995</item>
+        <item name="android:textSize">22sp</item>
+    </style>
+    <style name="CalcButton.Operator" parent="CalcButton">
+        <item name="android:background">@drawable/bg_button_operator</item>
+        <item name="android:textColor">#81C995</item>
+        <item name="android:textSize">26sp</item>
+    </style>
+    <style name="CalcButton.Equals" parent="CalcButton">
+        <item name="android:background">@drawable/bg_button_equals</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">28sp</item>
+    </style>
 
-<style name="LightNumBtn">
-    <item name="android:layout_width">0dp</item>
-    <item name="android:layout_height">66dp</item>
-    <item name="android:layout_weight">1</item>
-    <item name="android:layout_margin">4dp</item>
-    <item name="android:background">@drawable/bg_circle_btn</item>
-    <item name="android:textColor">@color/text_primary</item>
-    <item name="android:textSize">22sp</item>
-    <item name="android:textAllCaps">false</item>
-</style>
+    <style name="CalcRow">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_marginBottom">8dp</item>
+    </style>
 
-<style name="LightSciBtn" parent="LightNumBtn">
-    <item name="android:layout_height">52dp</item>
-    <item name="android:textSize">16sp</item>
-</style>
+    <style name="LightNumBtn">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">66dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_margin">4dp</item>
+        <item name="android:background">@drawable/bg_circle_btn</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
 
-<style name="LightEqBtn" parent="LightNumBtn">
-    <item name="android:background">@drawable/bg_circle_orange</item>
-    <item name="android:textColor">@color/surface_card</item>
-    <item name="android:textSize">26sp</item>
-</style>
+    <style name="LightSciBtn" parent="LightNumBtn">
+        <item name="android:layout_height">52dp</item>
+        <item name="android:textSize">16sp</item>
+    </style>
 
-<style name="ConverterCard">
-    <item name="android:layout_width">match_parent</item>
-    <item name="android:layout_height">wrap_content</item>
-    <item name="android:layout_marginBottom">10dp</item>
-    <item name="android:background">@drawable/bg_card_rounded</item>
-    <item name="android:padding">16dp</item>
-    <item name="android:textColor">@color/text_primary</item>
-    <item name="android:textSize">16sp</item>
-</style>
+    <style name="LightEqBtn" parent="LightNumBtn">
+        <item name="android:background">@drawable/bg_circle_orange</item>
+        <item name="android:textColor">@color/surface_card</item>
+        <item name="android:textSize">26sp</item>
+    </style>
+
+    <style name="ConverterCard">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginBottom">10dp</item>
+        <item name="android:background">@drawable/bg_card_rounded</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+</resources>
