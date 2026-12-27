@@ -1,4 +1,4 @@
-package com.example.calculator;
+package com.promaker3916.calculator;
 
 import android.content.SharedPreferences;
 import android.os.Bundle;
@@ -19,9 +19,7 @@ import java.net.URL;
 import java.text.DecimalFormat;
 import java.text.DecimalFormatSymbols;
 import java.text.SimpleDateFormat;
-import java.util.ArrayList;
 import java.util.Date;
-import java.util.List;
 import java.util.Locale;
 import java.util.concurrent.Executors;
 import java.util.regex.Matcher;
