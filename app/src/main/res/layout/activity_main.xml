@@ -14,13 +14,11 @@
         android:gravity="center_vertical"
         android:layout_marginBottom="16dp">
 
-        <!-- Mode Selector Tabs -->
         <LinearLayout
             android:layout_width="0dp"
             android:layout_height="40dp"
             android:layout_weight="1"
             android:background="#1E1E1E"
-            android:cornerRadius="20dp"
             android:orientation="horizontal"
             android:padding="2dp">
 
@@ -30,9 +28,9 @@
                 android:layout_height="match_parent"
                 android:layout_weight="1"
                 android:background="@drawable/bg_tab_active"
-                text="Basic"
+                android:text="Basic"
                 android:textColor="#FFFFFF"
-                android:textSize="13sp"
+                android:textSize="12sp"
                 android:textAllCaps="false"/>
 
             <Button
@@ -43,7 +41,7 @@
                 android:background="@android:color/transparent"
                 android:text="Scientific"
                 android:textColor="#888888"
-                android:textSize="13sp"
+                android:textSize="12sp"
                 android:textAllCaps="false"/>
 
             <Button
@@ -54,7 +52,7 @@
                 android:background="@android:color/transparent"
                 android:text="Converter"
                 android:textColor="#888888"
-                android:textSize="13sp"
+                android:textSize="12sp"
                 android:textAllCaps="false"/>
         </LinearLayout>
 
@@ -62,9 +60,8 @@
             android:id="@+id/btnMenu"
             android:layout_width="40dp"
             android:layout_height="40dp"
-            android:background="?attr/selectableItemBackgroundBorderless"
+            android:background="@android:color/transparent"
             android:src="@android:drawable/ic_menu_moreoverflow"
-            android:tint="#FFFFFF"
             android:contentDescription="Menu"/>
     </LinearLayout>
 
@@ -81,12 +78,10 @@
             android:id="@+id/tvHistory"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="7,500×3+30,000=52,500"
+            android:text=""
             android:textColor="#888888"
             android:textSize="18sp"
-            android:gravity="end"
-            android:maxLines="2"
-            android:ellipsize="start"/>
+            android:gravity="end"/>
 
         <TextView
             android:id="@+id/tvResult"
@@ -96,8 +91,7 @@
             android:textColor="#FFFFFF"
             android:textSize="48sp"
             android:gravity="end"
-            android:singleLine="true"
-            android:ellipsize="marquee"/>
+            android:singleLine="true"/>
     </LinearLayout>
 
     <!-- Keypad Grid -->
@@ -105,40 +99,32 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:columnCount="4"
-        android:rowCount="5"
-        android:alignmentMode="alignMargins"
-        android:columnOrderPreserved="false">
+        android:rowCount="5">
 
-        <!-- Row 1 -->
         <Button android:id="@+id/btnAC" style="@style/CalcButton.Special" android:text="AC"/>
         <Button android:id="@+id/btnPercent" style="@style/CalcButton.Special" android:text="%"/>
         <Button android:id="@+id/btnBack" style="@style/CalcButton.Special" android:text="⌫"/>
         <Button android:id="@+id/btnDivide" style="@style/CalcButton.Operator" android:text="÷"/>
 
-        <!-- Row 2 -->
         <Button android:id="@+id/btn7" style="@style/CalcButton.Number" android:text="7"/>
         <Button android:id="@+id/btn8" style="@style/CalcButton.Number" android:text="8"/>
         <Button android:id="@+id/btn9" style="@style/CalcButton.Number" android:text="9"/>
         <Button android:id="@+id/btnMultiply" style="@style/CalcButton.Operator" android:text="×"/>
 
-        <!-- Row 3 -->
         <Button android:id="@+id/btn4" style="@style/CalcButton.Number" android:text="4"/>
         <Button android:id="@+id/btn5" style="@style/CalcButton.Number" android:text="5"/>
         <Button android:id="@+id/btn6" style="@style/CalcButton.Number" android:text="6"/>
         <Button android:id="@+id/btnMinus" style="@style/CalcButton.Operator" android:text="-"/>
 
-        <!-- Row 4 -->
         <Button android:id="@+id/btn1" style="@style/CalcButton.Number" android:text="1"/>
         <Button android:id="@+id/btn2" style="@style/CalcButton.Number" android:text="2"/>
         <Button android:id="@+id/btn3" style="@style/CalcButton.Number" android:text="3"/>
         <Button android:id="@+id/btnPlus" style="@style/CalcButton.Operator" android:text="+"/>
 
-        <!-- Row 5 -->
         <Button android:id="@+id/btnDoubleZero" style="@style/CalcButton.Number" android:text="00"/>
         <Button android:id="@+id/btn0" style="@style/CalcButton.Number" android:text="0"/>
         <Button android:id="@+id/btnDot" style="@style/CalcButton.Number" android:text="."/>
         <Button android:id="@+id/btnEquals" style="@style/CalcButton.Equals" android:text="="/>
-
     </GridLayout>
 
 </LinearLayout>
