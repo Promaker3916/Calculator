@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'com.example.calculator'
+    namespace 'com.promaker3916.calculator'
     compileSdk 34
 
     defaultConfig {
-        applicationId "com.example.calculator"
+        applicationId "com.promaker3916.calculator"
         minSdk 21
         targetSdk 34
         versionCode 1
