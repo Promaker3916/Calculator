@@ -115,7 +115,7 @@
             <LinearLayout style="@style/CalcRow">
                 <Button android:id="@+id/btnFact" style="@style/LightSciBtn" android:text="!" />
                 <Button android:id="@+id/btnPow" style="@style/LightSciBtn" android:text="^" />
-                <Button android:id/btnSqrt" style="@style/LightSciBtn" android:text="√" />
+                <Button android:id="@+id/btnSqrt" style="@style/LightSciBtn" android:text="√" />
                 <Button android:id="@+id/btnPi" style="@style/LightSciBtn" android:text="π" />
                 <Button android:id="@+id/btnE" style="@style/LightSciBtn" android:text="e" />
             </LinearLayout>
